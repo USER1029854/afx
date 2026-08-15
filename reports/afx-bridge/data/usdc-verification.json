@@ -1,0 +1,16 @@
+{
+  "chain": "Arbitrum One (42161)",
+  "bridgeReferencesAddress": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+  "matchesCanonicalCircleUSDC": true,
+  "proxy": {
+    "contractName": "FiatTokenProxy",
+    "etherscanVerifiedProxyFlag": true,
+    "implementationAddress": "0x86E721b43d4ECFa71119Dd38c0f938A75Fdb57B3",
+    "implementationContractName": "FiatTokenV2_2",
+    "eip1967ImplementationSlotReadsZero": true,
+    "eip1967SlotZeroExplanation": "Expected and normal -- Circle's FiatTokenProxy predates and does not use the EIP-1967 standard storage slot convention; it uses its own custom slot. This is a known characteristic of genuine Circle USDC deployments, not a red flag."
+  },
+  "bridgeUSDCBalanceLiveRead": 85075.83,
+  "defiLlamaReportedTVL": 85041.44,
+  "deltaExplanation": "Matches within normal snapshot-timing variance between the live balanceOf() read and DeFiLlama's last indexed snapshot."
+}

@@ -1,0 +1,14 @@
+{
+  "0x583726ca": "changeValidatorSet((uint64,address[],address[],uint64[]),(uint64,address[],uint64[]),(uint256,uint256,uint8)[])",
+  "0x9770e2c8": "emergencyUnlock((uint64,address[],address[],uint64[]),(uint64,address[],uint64[]),(uint256,uint256,uint8)[],uint64)",
+  "0x392dc2b8": "onlyUnlock((uint64,address[],uint64[]),(uint256,uint256,uint8)[],uint64)",
+  "0x4878ee53": "voteEmergencyLock()",
+  "0xb091049c": "unvoteEmergencyLock()",
+  "0xfc3f7ad3": "changeLockerThreshold(uint64,uint64,(uint64,address[],uint64[]),(uint256,uint256,uint8)[])",
+  "0x91ed1344": "changeDisputePeriodSeconds(uint64,uint64,(uint64,address[],uint64[]),(uint256,uint256,uint8)[])",
+  "0x66dc6f0a": "rejectWithdrawals(bytes32[],uint64,(uint64,address[],uint64[]),(uint256,uint256,uint8)[])",
+  "0xb86ffd6a": "changeLocker(address,bool,uint64,(uint64,address[],uint64[]),(uint256,uint256,uint8)[])",
+  "0x66c9c9d9": "changeFinalizer(address,bool,uint64,(uint64,address[],uint64[]),(uint256,uint256,uint8)[])",
+  "0xc5bdf3ca": "batchedFinalizeWithdrawals(bytes32[])",
+  "0xfff315b0": "finalizeValidatorSetChange()"
+}

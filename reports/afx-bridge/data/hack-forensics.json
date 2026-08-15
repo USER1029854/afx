@@ -1,0 +1,70 @@
+{
+  "summary": "Signature-recovery proof that 5 of 7 live hot validators authorized the 2026-07-22 $24,150,000 withdrawal.",
+  "createdWithdrawalTx": {
+    "hash": "0x217c45c1272550e0439e53243f2987b7fb3f58b1d33c222597bbb71851b93f74",
+    "block": 486657995,
+    "timestampUTC": "2026-07-22T21:26:35Z",
+    "submittedBy": "0x32E3200D6E944cd9bD1C8C9865293B07206e7A01",
+    "submitterNote": "Fresh, single-use EOA. 5 total transactions ever; only 1 ever sent to the bridge (this one). Not itself a validator -- batchedCreateWithdrawals is permissionless, callable by anyone holding valid signatures."
+  },
+  "finalizedWithdrawalTx": {
+    "hash": "0x50d0b3ec6c3f5fce0f10abf81540bbb508f421494aa2b3480c4a264b0436547b",
+    "block": 486658838,
+    "timestampUTC": "2026-07-22T21:30:25Z",
+    "amountUSD": 24150000.0,
+    "userAndDestination": "0x2f2974fAbc54dbA33442261211c06BD20E0FEefc",
+    "destinationIsContract": true,
+    "destinationBytecodeLength": 48
+  },
+  "messageHash": "0x558a989f405d706935fa15efee8eac6e32fbba7ea3f70dfd930c66436e7ed8c2",
+  "domainSeparator": "0xd473e1e40797a9299bbd0f10262e66ab3d8b76108a50e2e1f9e507e7f9fa2bc5",
+  "signingDigest": "0x417d4213ff618235c568f6932e8d389ca663d004c947ebe64de8f144ff957faa",
+  "digestFormula": "keccak256(0x1901 || domainSeparator || messageHash), where domainSeparator = keccak256(abi.encode(EIP712_DOMAIN_TYPEHASH, keccak256('Exchange'), keccak256('1'), chainId=42161, VERIFYING_CONTRACT=0x0100000000000000000000000000000000000001))",
+  "hotValidatorSetPassedInCalldata": {
+    "epoch": 0,
+    "matchesConstructorSetExactly": true,
+    "note": "Confirms the attacker used the real, current, still-active validator set -- not a spoofed or stale one."
+  },
+  "recoveredSignatures": [
+    {
+      "index": 0,
+      "v": 28,
+      "recoveredSigner": "0x00BB84aF06daC03BFe744Da13dF9D2D6fd8e77E5",
+      "matchesHotValidatorIndex": 0,
+      "power": 1428
+    },
+    {
+      "index": 1,
+      "v": 27,
+      "recoveredSigner": "0x27259f90D6ae500262AcE6E8428434e0c1f308F5",
+      "matchesHotValidatorIndex": 2,
+      "power": 1429
+    },
+    {
+      "index": 2,
+      "v": 28,
+      "recoveredSigner": "0x2e26dE22a92e41704B3eA00cc65a6CDA47b12c9e",
+      "matchesHotValidatorIndex": 3,
+      "power": 1428
+    },
+    {
+      "index": 3,
+      "v": 27,
+      "recoveredSigner": "0x52D4D9AD78a53a69bD089eE8f282CE0Cd0506Da7",
+      "matchesHotValidatorIndex": 4,
+      "power": 1428
+    },
+    {
+      "index": 4,
+      "v": 28,
+      "recoveredSigner": "0xBB472BC3962Ad02Ac660429FdBB319B5BC66DA7b",
+      "matchesHotValidatorIndex": 6,
+      "power": 1429
+    }
+  ],
+  "cumulativeSignerPower": 7142,
+  "totalValidatorPower": 10000,
+  "quorumFractionAchieved": "71.4% (bar is >66.67%)",
+  "recoveryMethod": "Python eth_keys.keys.Signature(vrs=(v-27, r, s)).recover_public_key_from_msg_hash(digest) against each (r,s,v) decoded from the create-withdrawal transaction's calldata. Reproducible from evidence/hack_create_tx.json + evidence/created_withdrawal_hack.json.",
+  "liveBridgeResponseAsOfReportTime": "No pause, no rejectWithdrawals, no changeValidatorSet, no emergencyUnlock/onlyUnlock, no locker/finalizer change recorded at any point after this transaction through block 494,871,222 (2026-08-15). All 5 signing keys remain live hot validators, lockers, and finalizers."
+}

@@ -1,0 +1,52 @@
+{
+  "deployer": "0xa3eca683bCB9d38102033cA4609eb8f2C960847E",
+  "chain": "Arbitrum One (42161)",
+  "note": "The same deployer key published this Bridge.sol pattern five times. Only the last is live.",
+  "deployments": [
+    {
+      "address": "0x10917CDBF39CfE1CF655b391Ca82480a117bb1EA",
+      "deployedAt": "2026-05-09T13:46:29Z",
+      "status": "dead",
+      "lifetimeTxCount": 1,
+      "usdcBalance": 0,
+      "note": "Only transaction ever is its own creation."
+    },
+    {
+      "address": "0x7ada0EBCFCa7429A94ae5af543508361935C8fbc",
+      "deployedAt": "2026-05-10T12:12:41Z",
+      "status": "dead",
+      "lifetimeTxCount": 1,
+      "usdcBalance": 0,
+      "note": "Only transaction ever is its own creation."
+    },
+    {
+      "address": "0x1849F83eA10Ef22D511b0897ed6E5FE956aF5739",
+      "deployedAt": "2026-05-10T13:36:06Z",
+      "status": "dead",
+      "lifetimeTxCount": 1,
+      "usdcBalance": 0,
+      "note": "Only transaction ever is its own creation."
+    },
+    {
+      "address": "0xf8e8b2c8E878858E3380CC90d499594CE32E2A91",
+      "deployedAt": "2026-05-11T19:23:26Z",
+      "status": "dead-paused",
+      "lifetimeTxCount": 42,
+      "usdcBalance": 0,
+      "note": "Ran as a working test bridge for ~2 hours on 2026-05-12: functional test cycle ($20.01 total), then all 7 validators deliberately voted voteEmergencyLock() in the same block, auto-pausing it. Never unlocked again. CRITICAL CONFIG DETAIL: constructor's hot and cold validator sets are IDENTICAL (same 7 addresses in both roles) -- the split-key model was not in effect here. See constructor-decoded-predecessor.json.",
+      "oneAnomalousEvent": {
+        "date": "2026-07-18T01:49:54Z",
+        "description": "Unrelated, never-before-seen EOA 0x91Fa1f95db1188ED39e4869Dc751482dc6EacB4E called voteEmergencyLock() against this long-dead contract; reverted (not a locker). Four days before the live bridge was drained. No confirmed link between the two events."
+      }
+    },
+    {
+      "address": "0xCb3B9A3E5668AFE84DC7A864B36b845dCE062e67",
+      "deployedAt": "2026-05-12T10:27:45Z",
+      "status": "LIVE - target of this report",
+      "lifetimeWithdrawalCount": 2465,
+      "lifetimeWithdrawnUSD": 26884375.14,
+      "usdcBalanceNow": 85075.83,
+      "note": "Deployed 94 minutes after the predecessor's pause drill. Reuses the SAME 7 hot addresses as the predecessor, but pairs them with a genuinely distinct set of 7 cold addresses for the first time."
+    }
+  ]
+}

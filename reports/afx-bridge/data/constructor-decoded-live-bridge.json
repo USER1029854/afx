@@ -1,0 +1,52 @@
+{
+  "contract": "live bridge (0xCb3B9A...)",
+  "usdcAddress": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+  "disputePeriodSeconds": 200,
+  "blockDurationMillis": 3000,
+  "lockerThreshold": 3,
+  "totalValidatorPower": 10000,
+  "validators": [
+    {
+      "index": 0,
+      "hot": "0x00BB84aF06daC03BFe744Da13dF9D2D6fd8e77E5",
+      "cold": "0x3b947f6c1e0184E829B2865A593952463714FC5E",
+      "power": 1428
+    },
+    {
+      "index": 1,
+      "hot": "0x0C95AB7e26Df9F63cc6E06DF8ee897B822d8C77c",
+      "cold": "0x5627db96DFC7e65A4Af043FfB700490b2B20b2D3",
+      "power": 1429
+    },
+    {
+      "index": 2,
+      "hot": "0x27259f90D6ae500262AcE6E8428434e0c1f308F5",
+      "cold": "0x705a47DD4Ec15357F16370E7EdeB1eCF41348054",
+      "power": 1429
+    },
+    {
+      "index": 3,
+      "hot": "0x2e26dE22a92e41704B3eA00cc65a6CDA47b12c9e",
+      "cold": "0x8624691B02334e020b96b63CfA98a9C1e1a704b6",
+      "power": 1428
+    },
+    {
+      "index": 4,
+      "hot": "0x52D4D9AD78a53a69bD089eE8f282CE0Cd0506Da7",
+      "cold": "0xa0b9601Ab1140Ff0569BaF2404663bbd56CcBeC0",
+      "power": 1428
+    },
+    {
+      "index": 5,
+      "hot": "0x5553EA7Bda594aDE7AFe91D279779a42b2B84208",
+      "cold": "0xb48201115C358b085cF2e372e7274D6BED25C673",
+      "power": 1429
+    },
+    {
+      "index": 6,
+      "hot": "0xBB472BC3962Ad02Ac660429FdBB319B5BC66DA7b",
+      "cold": "0xb8F1D77221E82c899dE7bD78c2651eC05cc058a6",
+      "power": 1429
+    }
+  ]
+}

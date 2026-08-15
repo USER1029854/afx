@@ -1,0 +1,47 @@
+{
+  "Paused(address)": [],
+  "Unpaused(address)": [],
+  "EmergencyLocked(uint64,uint64)": [],
+  "EmergencyUnlocked(uint64,uint64)": [],
+  "OnlyUnlocked(uint64,uint64)": [],
+  "RequestedValidatorSetChange(uint64,bytes32,bytes32,uint64)": [
+    {
+      "address": "0xcb3b9a3e5668afe84dc7a864b36b845dce062e67",
+      "topics": [
+        "0x322480e3071921df2f83d002d2e7cb1fddd42000f0d478da9ef1c4626d9be6b1"
+      ],
+      "data": "0x000000000000000000000000000000000000000000000000000000000000000029641d45c0fedc3714f546ea57ee0d50893969a4d40994a27fe6f22b9ae15ff8b94edf4b8f3f6bd981531b306ce12aa3e3474eb19179871a886e279eb559816e000000000000000000000000000000000000000000000000000000006a0300a1",
+      "blockNumber": "0x1b89dedf",
+      "blockHash": "0x3b81c7cc0d3360bdcf823d6545e8b80482f6d650b9da3ada16cebef50adfd3db",
+      "timeStamp": "0x6a0300a1",
+      "gasPrice": "0x133d4b1",
+      "gasUsed": "0x460c77",
+      "logIndex": "0x7",
+      "transactionHash": "0x67b305c6348e3353be031ce86ee7672a47be33236517f384484cc9690284a87a",
+      "transactionIndex": "0x2"
+    }
+  ],
+  "FinalizedValidatorSetChange(uint64,bytes32,bytes32)": [
+    {
+      "address": "0xcb3b9a3e5668afe84dc7a864b36b845dce062e67",
+      "topics": [
+        "0xe9d98cd0415925b2e9de510f3e6331525815039589102c66b289dc6e1816c310"
+      ],
+      "data": "0x000000000000000000000000000000000000000000000000000000000000000029641d45c0fedc3714f546ea57ee0d50893969a4d40994a27fe6f22b9ae15ff8b94edf4b8f3f6bd981531b306ce12aa3e3474eb19179871a886e279eb559816e",
+      "blockNumber": "0x1b89dedf",
+      "blockHash": "0x3b81c7cc0d3360bdcf823d6545e8b80482f6d650b9da3ada16cebef50adfd3db",
+      "timeStamp": "0x6a0300a1",
+      "gasPrice": "0x133d4b1",
+      "gasUsed": "0x460c77",
+      "logIndex": "0x8",
+      "transactionHash": "0x67b305c6348e3353be031ce86ee7672a47be33236517f384484cc9690284a87a",
+      "transactionIndex": "0x2"
+    }
+  ],
+  "ChangedLocker(address,bool)": [],
+  "ChangedFinalizer(address,bool)": [],
+  "ChangedLockerThreshold(uint64)": [],
+  "ChangedDisputePeriodSeconds(uint64)": [],
+  "ChangedBlockDurationMillis(uint64)": [],
+  "RejectedWithdrawal((address,address,uint64,uint64,uint64,uint64,bytes32))": []
+}

@@ -1,0 +1,360 @@
+{
+  "contract": "0xCb3B9A3E5668AFE84DC7A864B36b845dCE062e67",
+  "totalFinalizedWithdrawals": 2465,
+  "totalWithdrawnUSD": 26884375.14,
+  "singleLargestWithdrawalUSD": 24150000.0,
+  "singleLargestWithdrawalShareOfLifetimeVolume": "89.8%",
+  "top50LargestWithdrawals": [
+    {
+      "usd": 24150000.0,
+      "user": "0x2f2974fAbc54dbA33442261211c06BD20E0FEefc",
+      "destination": "0x2f2974fAbc54dbA33442261211c06BD20E0FEefc",
+      "timestampUTC": "2026-07-22T21:30:25Z",
+      "txHash": "0x50d0b3ec6c3f5fce0f10abf81540bbb508f421494aa2b3480c4a264b0436547b"
+    },
+    {
+      "usd": 116114.53,
+      "user": "0x27b130cC4Ee8e8c123CF7E27cebA9c09a1914b31",
+      "destination": "0x52AdA1A99e8eefd40a4803E70296ac44c4C2C770",
+      "timestampUTC": "2026-07-20T12:19:44Z",
+      "txHash": "0xbbf47a41a9192b2249368353e7d7878b192cf6c18e0894548c5a2ab74b613fc3"
+    },
+    {
+      "usd": 70230.87,
+      "user": "0x01c80F69cb27ff10506Df825CfF859ffC8721EB2",
+      "destination": "0x01c80F69cb27ff10506Df825CfF859ffC8721EB2",
+      "timestampUTC": "2026-06-22T02:08:02Z",
+      "txHash": "0xd0f8c1d89171b83dd1ddbf91b32b2265e795c351e3878ee9d7d775a904e0d300"
+    },
+    {
+      "usd": 57500.36,
+      "user": "0xaBE0E4B467f7C28828b0557dDDc8a19957Bb496c",
+      "destination": "0x14F1Ab189726A522762BA87dC7A2aa17F586E4CF",
+      "timestampUTC": "2026-07-22T09:02:06Z",
+      "txHash": "0xe11e1664940edec7650e2ce1c8f22799dd2b21bae26161c047bd83f8804dc506"
+    },
+    {
+      "usd": 50000.0,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-06-24T14:57:17Z",
+      "txHash": "0x6a6d1207aa8fff488a694cf7d975d4b674c0ce606bfe279026bf114ea155f263"
+    },
+    {
+      "usd": 36852.42,
+      "user": "0x044ffB482D07d745dCA07007aBCa20bFA698c915",
+      "destination": "0x044ffB482D07d745dCA07007aBCa20bFA698c915",
+      "timestampUTC": "2026-07-22T07:29:11Z",
+      "txHash": "0x6c3509ba9fef38d4121452440a6bb2dcc2bd74108d8238aaa7a17f87dfacf197"
+    },
+    {
+      "usd": 33226.0,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-07-15T18:36:33Z",
+      "txHash": "0xaa7f5f83210a763a4109a384d75d119ca3ff9329c3b2057abd4dda0abf4d8ae9"
+    },
+    {
+      "usd": 30652.52,
+      "user": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "destination": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "timestampUTC": "2026-06-15T08:24:17Z",
+      "txHash": "0x785882b49c8f14578be419e275aeac62fcc779c790287d17c89a986e032bf358"
+    },
+    {
+      "usd": 30000.0,
+      "user": "0x34C508E991FCDc94EB0fb3ca32c5fb9f4E153D13",
+      "destination": "0x34C508E991FCDc94EB0fb3ca32c5fb9f4E153D13",
+      "timestampUTC": "2026-07-07T23:08:47Z",
+      "txHash": "0xe7baff495bc8f2e4d358d48301f6eb354e07c13d5e05f0cb8e0d3102494ed43f"
+    },
+    {
+      "usd": 30000.0,
+      "user": "0xaBE0E4B467f7C28828b0557dDDc8a19957Bb496c",
+      "destination": "0x14F1Ab189726A522762BA87dC7A2aa17F586E4CF",
+      "timestampUTC": "2026-07-22T08:50:00Z",
+      "txHash": "0x8ec41a84dc555b0756a6a29cf8586f82cf6aaf54e2f4d56a8c7f8ee611ebb89d"
+    },
+    {
+      "usd": 29999.32,
+      "user": "0x01c80F69cb27ff10506Df825CfF859ffC8721EB2",
+      "destination": "0x01c80F69cb27ff10506Df825CfF859ffC8721EB2",
+      "timestampUTC": "2026-06-19T01:43:54Z",
+      "txHash": "0x84636cf935627d94c12d84846d354a5364f8a63d96abb147d192fedb42b9447b"
+    },
+    {
+      "usd": 25192.04,
+      "user": "0xABa0BBCd54701B6280D8D9a8Fe932B68B24A7DF2",
+      "destination": "0xABa0BBCd54701B6280D8D9a8Fe932B68B24A7DF2",
+      "timestampUTC": "2026-06-18T16:19:49Z",
+      "txHash": "0x37abe2f0059324075d69ae0f141c490027eebb4ded90485c2abc80190016295a"
+    },
+    {
+      "usd": 24970.71,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-06-25T14:02:47Z",
+      "txHash": "0x38cd6a67c650e6a6dee69ce83ed4128046d2c32eda0ddc6a56f2a86556ec34e4"
+    },
+    {
+      "usd": 24021.0,
+      "user": "0x95DD5C1e8C02e0BAd8e164E90b92265FB8f70948",
+      "destination": "0x95DD5C1e8C02e0BAd8e164E90b92265FB8f70948",
+      "timestampUTC": "2026-07-19T18:34:04Z",
+      "txHash": "0xa2a58c2c47f698dd733fd23afffaa31490b20afda0933c4b3af051df1289176a"
+    },
+    {
+      "usd": 23574.41,
+      "user": "0x135e24290E5237C733a11323300043d58e78219D",
+      "destination": "0x135e24290E5237C733a11323300043d58e78219D",
+      "timestampUTC": "2026-06-05T06:56:42Z",
+      "txHash": "0xc8b59eccc16119ca44c844cf821fafe1a1181cef2a47d3b8ce4c48ffde8a5a2e"
+    },
+    {
+      "usd": 22379.0,
+      "user": "0x5E0b351bADaDb5C0f190262b3e53153bFef38C0F",
+      "destination": "0x5E0b351bADaDb5C0f190262b3e53153bFef38C0F",
+      "timestampUTC": "2026-07-21T17:13:40Z",
+      "txHash": "0x2fd1a1eadc2870a03827c81d97dd23fc8040ccfdeb564922d1d5a16ca250d4a5"
+    },
+    {
+      "usd": 20412.39,
+      "user": "0x8987Ed712C809a1112DF8c9b5Afb5131e3b0CE7D",
+      "destination": "0x8987Ed712C809a1112DF8c9b5Afb5131e3b0CE7D",
+      "timestampUTC": "2026-07-21T07:19:49Z",
+      "txHash": "0x77068c092e1d082b50e96c5dcc918fc19dc1872c83707131187c0041d2564f74"
+    },
+    {
+      "usd": 20000.0,
+      "user": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "destination": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "timestampUTC": "2026-06-15T07:59:20Z",
+      "txHash": "0xb02069f2969243e6b854f97811b30b6c0c978fcbfb75e9f86204ecd81f663720"
+    },
+    {
+      "usd": 20000.0,
+      "user": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "destination": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "timestampUTC": "2026-06-15T08:05:00Z",
+      "txHash": "0x980f11f122618948c5dd4eb0e2fd3b4c34885b86fee47216a69f580bed1895bc"
+    },
+    {
+      "usd": 20000.0,
+      "user": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "destination": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "timestampUTC": "2026-06-15T08:17:37Z",
+      "txHash": "0x9c1952b39f83a856e6e5d9766d7f375e17b98170211884641e92661a53ec3697"
+    },
+    {
+      "usd": 20000.0,
+      "user": "0x343CA7a59A25acfe2fAD3F7947f74E3AE56Cd55D",
+      "destination": "0x1fbB11ab9bEE646c3507b58832a479e8983eC83c",
+      "timestampUTC": "2026-07-19T20:52:08Z",
+      "txHash": "0x31e65f10a2c16a9244a9807284c5c706924264ae38348a78f715a09f19c80d7b"
+    },
+    {
+      "usd": 20000.0,
+      "user": "0x343CA7a59A25acfe2fAD3F7947f74E3AE56Cd55D",
+      "destination": "0x1fbB11ab9bEE646c3507b58832a479e8983eC83c",
+      "timestampUTC": "2026-07-19T20:57:13Z",
+      "txHash": "0x29c99545baac99fa10d67acd9f8075b5118a695bb7c4f667c62d5ea25ad6030e"
+    },
+    {
+      "usd": 19999.84,
+      "user": "0x5E0b351bADaDb5C0f190262b3e53153bFef38C0F",
+      "destination": "0x5E0b351bADaDb5C0f190262b3e53153bFef38C0F",
+      "timestampUTC": "2026-07-22T09:59:31Z",
+      "txHash": "0xf4772dfc415386b481257aa2b24654ebe4f0d81861569d62624284850e9a8483"
+    },
+    {
+      "usd": 19991.26,
+      "user": "0xF27Fc0EC8D036328b82CB14a31a412ac4995E4A8",
+      "destination": "0xF27Fc0EC8D036328b82CB14a31a412ac4995E4A8",
+      "timestampUTC": "2026-07-15T04:17:39Z",
+      "txHash": "0xfd5a612f8eeed979f694d7d4b67459a6ebd62119a5a75c1de77cc31e63c20af0"
+    },
+    {
+      "usd": 18681.52,
+      "user": "0x40372247E989c98bE90417e69EDe17F45e88633b",
+      "destination": "0x40372247E989c98bE90417e69EDe17F45e88633b",
+      "timestampUTC": "2026-07-22T20:47:10Z",
+      "txHash": "0xbf9e122b078fff5b192a4e913b5cafa17b404a30e47cd3cd1a7cbe39a9d33685"
+    },
+    {
+      "usd": 18079.96,
+      "user": "0xcE994085187C074360127c7c434748243e890512",
+      "destination": "0xcE994085187C074360127c7c434748243e890512",
+      "timestampUTC": "2026-07-14T15:04:25Z",
+      "txHash": "0xcf8bf1aa0a3ed5aee7d3bdf7d596579d0d1c64e6bc5f53df99ac9a6a76a31197"
+    },
+    {
+      "usd": 18065.06,
+      "user": "0xBCa0da92D7DA71884Dc3E3A944cea0135e14e10e",
+      "destination": "0xBCa0da92D7DA71884Dc3E3A944cea0135e14e10e",
+      "timestampUTC": "2026-07-14T21:55:54Z",
+      "txHash": "0x21de47c6d7087a791ec6285958798e4c9080f8135d940563924fce26dc99dc90"
+    },
+    {
+      "usd": 18000.0,
+      "user": "0x40372247E989c98bE90417e69EDe17F45e88633b",
+      "destination": "0x40372247E989c98bE90417e69EDe17F45e88633b",
+      "timestampUTC": "2026-07-22T20:39:43Z",
+      "txHash": "0xc99134795c6880d09ae0b3a40a2aa739ae73ca8463f2e4e66d42d47009225fbe"
+    },
+    {
+      "usd": 15500.0,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-06-23T08:30:42Z",
+      "txHash": "0xeb5bae8bf7e8b379e9906186d3723c969ad2294a22c85545f2d79c0d5f84e91b"
+    },
+    {
+      "usd": 15000.0,
+      "user": "0xE66c45cE64494E7094Fb29c26D1C4083B7752c53",
+      "destination": "0xE66c45cE64494E7094Fb29c26D1C4083B7752c53",
+      "timestampUTC": "2026-06-09T00:34:09Z",
+      "txHash": "0xdc1077bdb41510c82d4f692dae8063c9770b9f103e2f56a64a296f7c7e9ee712"
+    },
+    {
+      "usd": 15000.0,
+      "user": "0x343CA7a59A25acfe2fAD3F7947f74E3AE56Cd55D",
+      "destination": "0x1fbB11ab9bEE646c3507b58832a479e8983eC83c",
+      "timestampUTC": "2026-07-19T22:15:09Z",
+      "txHash": "0x804dfb30471853321c7d3d0911a8a3804c7dc0df46fa45b2f07568b976901d46"
+    },
+    {
+      "usd": 14848.14,
+      "user": "0xBCa0da92D7DA71884Dc3E3A944cea0135e14e10e",
+      "destination": "0xBCa0da92D7DA71884Dc3E3A944cea0135e14e10e",
+      "timestampUTC": "2026-06-10T09:30:42Z",
+      "txHash": "0x09f0bad6b585e5fae30810a6bd233ff83a65cd0f8aa6026b0d0b2bb256dbc37f"
+    },
+    {
+      "usd": 14390.44,
+      "user": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "destination": "0x083aa652997Cf0C6D9641e40F725e87198C74DDA",
+      "timestampUTC": "2026-06-15T07:48:14Z",
+      "txHash": "0x9c854be47b44c73b087b2eda06fcecb8662e71199090a952bd6c0a7019ee123d"
+    },
+    {
+      "usd": 14272.16,
+      "user": "0x690B19866Ebed06608B1796229B1966667E27474",
+      "destination": "0x690B19866Ebed06608B1796229B1966667E27474",
+      "timestampUTC": "2026-07-15T22:14:47Z",
+      "txHash": "0x54f8ccc2da158f7c8006e28e04fe055c4d88e709d21678ae4128bba70acf7703"
+    },
+    {
+      "usd": 14199.76,
+      "user": "0xd5B12178161244cD1ac9EE4857B53f0B6e7c5a46",
+      "destination": "0xd5B12178161244cD1ac9EE4857B53f0B6e7c5a46",
+      "timestampUTC": "2026-07-03T07:37:49Z",
+      "txHash": "0xd32a97d07721daca3b866902a0be68e3537107212c1616091a182129331919e3"
+    },
+    {
+      "usd": 14000.17,
+      "user": "0x921709ff63866931bc942Fc1b2D98f5EB73290A0",
+      "destination": "0x921709ff63866931bc942Fc1b2D98f5EB73290A0",
+      "timestampUTC": "2026-06-17T16:52:10Z",
+      "txHash": "0xa56ac89fe14264b9485c867c767db58bd588371ddc545d43daad4a3297efb15b"
+    },
+    {
+      "usd": 13847.31,
+      "user": "0x430b028b15F31F6B80fe56C435891C1EB7FbBC73",
+      "destination": "0x430b028b15F31F6B80fe56C435891C1EB7FbBC73",
+      "timestampUTC": "2026-06-28T20:43:42Z",
+      "txHash": "0x209a7f2ed36a1c504f8fcf2f75b5c7b6b4d41dab1fa70e848ec7aca7692e4fb9"
+    },
+    {
+      "usd": 13729.88,
+      "user": "0x59C23918aEe9a622231686b81E8Ddd6B89ad1f0b",
+      "destination": "0x59C23918aEe9a622231686b81E8Ddd6B89ad1f0b",
+      "timestampUTC": "2026-07-22T14:07:08Z",
+      "txHash": "0x1d0accd8b46520509cc20e09ca6863424af849f59b8d96e4bdd63e6b8457be8e"
+    },
+    {
+      "usd": 13272.92,
+      "user": "0x1b4018D032d1D0468Bd4C52dA6B5Da7c4c1843f2",
+      "destination": "0x1b4018D032d1D0468Bd4C52dA6B5Da7c4c1843f2",
+      "timestampUTC": "2026-06-05T08:29:52Z",
+      "txHash": "0xd8273017d3d579af72d096153ed8c1027e0e007ec4117031fcc95e97543da274"
+    },
+    {
+      "usd": 13000.0,
+      "user": "0x921e2CF7942DB69Dc33288Eb310CD78090Ab10d8",
+      "destination": "0x921e2CF7942DB69Dc33288Eb310CD78090Ab10d8",
+      "timestampUTC": "2026-07-15T04:18:28Z",
+      "txHash": "0x4ade642811ca83e591e6be1e07eccbd0c1186ab7c8f1d23764423d2800d87129"
+    },
+    {
+      "usd": 12479.29,
+      "user": "0xC435A61aED241439f85fDE4Ddf98E16c2e142A08",
+      "destination": "0xC435A61aED241439f85fDE4Ddf98E16c2e142A08",
+      "timestampUTC": "2026-07-15T11:21:58Z",
+      "txHash": "0x32f277caa03553f003b6366a1bb5bb3c8caf8ac47213e73f5c788b5ec2ff1c39"
+    },
+    {
+      "usd": 12053.0,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-07-07T16:21:25Z",
+      "txHash": "0xd7dd64f3bde908793f75f3332a49b7ece6c47b36e91516fef6e2e2de1b70da2a"
+    },
+    {
+      "usd": 12000.0,
+      "user": "0x7Dc99dFA4f981Fea8C4343aFA956BdEb799543c0",
+      "destination": "0x7Dc99dFA4f981Fea8C4343aFA956BdEb799543c0",
+      "timestampUTC": "2026-07-21T07:13:28Z",
+      "txHash": "0xf64a755e4d9334647822f4d8b5cdb179b0c6d9b5b9c6f79e8e83106a9a9ffaba"
+    },
+    {
+      "usd": 11900.0,
+      "user": "0xC79c7131d004b122451079C3Ce76421AFEE9380f",
+      "destination": "0xC79c7131d004b122451079C3Ce76421AFEE9380f",
+      "timestampUTC": "2026-06-11T09:33:03Z",
+      "txHash": "0xc92f7d935d704c7106a2abcceace0a71f6e0bbbc8b2103abe8478ab33ad0e3d7"
+    },
+    {
+      "usd": 11801.0,
+      "user": "0x20283b2035a3687d818c1F68C8334249177126A4",
+      "destination": "0x20283b2035a3687d818c1F68C8334249177126A4",
+      "timestampUTC": "2026-06-15T11:07:30Z",
+      "txHash": "0x966a9f07af513a430686f0d3bf26731cc0b2c4f4b2a77fac248b4a49aad198e8"
+    },
+    {
+      "usd": 11624.15,
+      "user": "0xE66c45cE64494E7094Fb29c26D1C4083B7752c53",
+      "destination": "0xE66c45cE64494E7094Fb29c26D1C4083B7752c53",
+      "timestampUTC": "2026-06-11T04:40:21Z",
+      "txHash": "0x177d34a81de5231fb0eaf2b52e50fea141bd24ad8ffa678f3a742bef327f594c"
+    },
+    {
+      "usd": 11490.0,
+      "user": "0x44494524f57Dd2E3d9ab46A520AaC74Dd1d15876",
+      "destination": "0x44494524f57Dd2E3d9ab46A520AaC74Dd1d15876",
+      "timestampUTC": "2026-06-10T10:05:23Z",
+      "txHash": "0x68abafe72c122ac85e2de2136612c6438b44665f551f0f88f6957fa40261e7c8"
+    },
+    {
+      "usd": 11334.72,
+      "user": "0xf945d89a4F200E3bC0F85574E6438c3E993c768C",
+      "destination": "0xf945d89a4F200E3bC0F85574E6438c3E993c768C",
+      "timestampUTC": "2026-06-10T00:39:30Z",
+      "txHash": "0x196cc60dcb158435cae6edc6b2158e43467b4fb930ba5a1eba987f59cf1de0bd"
+    },
+    {
+      "usd": 11000.0,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-06-10T10:02:11Z",
+      "txHash": "0xdb5a75b9fb9534daf79dd3bccbcb67a1b507e275101ff518b1ed00619c1083fa"
+    },
+    {
+      "usd": 11000.0,
+      "user": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "destination": "0x7b5a157238b2a9b6372C0Abeda51F55E90740A2A",
+      "timestampUTC": "2026-06-18T21:45:06Z",
+      "txHash": "0xd347f106a10513e66fbcb81ae4cb40353424b10cbf29ba9792f0ba9707a9445b"
+    }
+  ],
+  "fullRawEventLog": "See evidence/finalized_withdrawals_all_2465.json for the complete, unfiltered list this summary was computed from."
+}

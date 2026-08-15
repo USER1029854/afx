@@ -1,0 +1,20 @@
+{
+  "0x98185c1fc2bbe9d84571c908c2db15c64a0bb44a52f665421a610636027f21d9": "CreatedWithdrawal(address,address,uint64,uint64,bytes32,uint64)",
+  "0xe5c7fe3a4ffca1590f26d74c8ba8b0db69557f7f4607a2a43f82e93041611978": "FinalizedWithdrawal(address,address,uint64,uint64,bytes32)",
+  "0x322480e3071921df2f83d002d2e7cb1fddd42000f0d478da9ef1c4626d9be6b1": "RequestedValidatorSetChange(uint64,bytes32,bytes32,uint64)",
+  "0xe9d98cd0415925b2e9de510f3e6331525815039589102c66b289dc6e1816c310": "FinalizedValidatorSetChange(uint64,bytes32,bytes32)",
+  "0x686cb4bac974cd11b0f8a75fc7c7764ed12cc46faaec53110f807aa802a7acb4": "FailedWithdrawal(bytes32,uint32)",
+  "0x313ff3c9c5bbb5a661014c31885c32d44582260e01f56bf98bc6e0421b7b6782": "ChangedLocker(address,bool)",
+  "0xa2dc875d1f90a167d873c30143e7631eb311ea851e74c8c4e9b92c80efeba489": "FailedPermitDeposit(address,uint64,uint32)",
+  "0x39dc7b827313bbffba278d2804894e668ed81b2b21915652555d7b1265f88f2e": "FailedApprovalDeposit(address,uint64,uint32)",
+  "0x0d31a82f13decbb0297451b82cef49203ad376f36c5aa2579f3a49a2383c1303": "ChangedFinalizer(address,bool)",
+  "0x04edaf680108675f58d2ea70e9e7886c39ed38b66439622f8362d36595fe8169": "ChangedDisputePeriodSeconds(uint64)",
+  "0x0ef2da393c3832a8f08ce447e14948d21e84f864facf7327137387bd0596a563": "ChangedBlockDurationMillis(uint64)",
+  "0x2dbe453726b24b2cee427a7d6e2dcc9f353f16bee104f3d21480157a0ee409f7": "ChangedLockerThreshold(uint64)",
+  "0x45a35496aafbc654cefe44685702d6a27cac17a6af3746544f11f26817cda60f": "RejectedWithdrawal((address,address,uint64,uint64,uint64,uint64,bytes32))",
+  "0x9c26fb02a43406efa96d925dd70c0ce9148cb6580eede38ce4de4e82b6a9d104": "EmergencyLocked(uint64,uint64)",
+  "0x014ad159e68b2b36cff8d9547e89f4c19978f4bd965cff8f90e3e8131bc5fe0c": "EmergencyUnlocked(uint64,uint64)",
+  "0xa6b2da1b7d25221212f19f299a2c2548dac3d905016d1b050cefe33defde7296": "OnlyUnlocked(uint64,uint64)",
+  "0x62e78cea01bee320cd4e420270b5ea74000d11b0c9f74754ebdbfc544b05a258": "Paused(address)",
+  "0x5db9ee0a495bf2e6ff9c91a7834c1ba4fdd244a5e8aa4e537bd38aeae4b073aa": "Unpaused(address)"
+}

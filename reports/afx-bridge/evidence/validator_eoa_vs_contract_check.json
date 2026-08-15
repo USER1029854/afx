@@ -1,0 +1,82 @@
+{
+  "hot_0_0x00bb84af06dac03bfe744da13df9d2d6fd8e77e5": {
+    "address": "0x00bb84af06dac03bfe744da13df9d2d6fd8e77e5",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_0_0x3b947f6c1e0184e829b2865a593952463714fc5e": {
+    "address": "0x3b947f6c1e0184e829b2865a593952463714fc5e",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "hot_1_0x0c95ab7e26df9f63cc6e06df8ee897b822d8c77c": {
+    "address": "0x0c95ab7e26df9f63cc6e06df8ee897b822d8c77c",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_1_0x5627db96dfc7e65a4af043ffb700490b2b20b2d3": {
+    "address": "0x5627db96dfc7e65a4af043ffb700490b2b20b2d3",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "hot_2_0x27259f90d6ae500262ace6e8428434e0c1f308f5": {
+    "address": "0x27259f90d6ae500262ace6e8428434e0c1f308f5",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_2_0x705a47dd4ec15357f16370e7edeb1ecf41348054": {
+    "address": "0x705a47dd4ec15357f16370e7edeb1ecf41348054",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "hot_3_0x2e26de22a92e41704b3ea00cc65a6cda47b12c9e": {
+    "address": "0x2e26de22a92e41704b3ea00cc65a6cda47b12c9e",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_3_0x8624691b02334e020b96b63cfa98a9c1e1a704b6": {
+    "address": "0x8624691b02334e020b96b63cfa98a9c1e1a704b6",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "hot_4_0x52d4d9ad78a53a69bd089ee8f282ce0cd0506da7": {
+    "address": "0x52d4d9ad78a53a69bd089ee8f282ce0cd0506da7",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_4_0xa0b9601ab1140ff0569baf2404663bbd56ccbec0": {
+    "address": "0xa0b9601ab1140ff0569baf2404663bbd56ccbec0",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "hot_5_0x5553ea7bda594ade7afe91d279779a42b2b84208": {
+    "address": "0x5553ea7bda594ade7afe91d279779a42b2b84208",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_5_0xb48201115c358b085cf2e372e7274d6bed25c673": {
+    "address": "0xb48201115c358b085cf2e372e7274d6bed25c673",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "hot_6_0xbb472bc3962ad02ac660429fdbb319b5bc66da7b": {
+    "address": "0xbb472bc3962ad02ac660429fdbb319b5bc66da7b",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "cold_6_0xb8f1d77221e82c899de7bd78c2651ec05cc058a6": {
+    "address": "0xb8f1d77221e82c899de7bd78c2651ec05cc058a6",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "deployer": {
+    "address": "0xa3eca683bcb9d38102033ca4609eb8f2c960847e",
+    "is_contract": false,
+    "code_len": 2
+  },
+  "exploiter_dest": {
+    "address": "0x2f2974fabc54dba33442261211c06bd20e0feefc",
+    "is_contract": true,
+    "code_len": 48
+  }
+}

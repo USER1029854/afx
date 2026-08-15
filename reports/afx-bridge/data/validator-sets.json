@@ -1,0 +1,166 @@
+{
+  "asOfBlock": 494871222,
+  "asOfTimestampUTC": "2026-08-15T17:39:30Z",
+  "note": "hotValidatorSetHash and coldValidatorSetHash read live from the contract were cryptographically verified to equal keccak256(validators, powers, epoch=0) computed from these exact constructor addresses -- i.e. the validator set has NEVER changed since deployment. Lockers and finalizers are, in practice, identical to the hot validator set (zero ChangedLocker / ChangedFinalizer events exist).",
+  "hotValidators": [
+    {
+      "index": 0,
+      "address": "0x00BB84aF06daC03BFe744Da13dF9D2D6fd8e77E5",
+      "power": 1428,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": true,
+      "isEOA": true
+    },
+    {
+      "index": 1,
+      "address": "0x0C95AB7e26Df9F63cc6E06DF8ee897B822d8C77c",
+      "power": 1429,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": false,
+      "isEOA": true
+    },
+    {
+      "index": 2,
+      "address": "0x27259f90D6ae500262AcE6E8428434e0c1f308F5",
+      "power": 1429,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": true,
+      "isEOA": true
+    },
+    {
+      "index": 3,
+      "address": "0x2e26dE22a92e41704B3eA00cc65a6CDA47b12c9e",
+      "power": 1428,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": true,
+      "isEOA": true
+    },
+    {
+      "index": 4,
+      "address": "0x52D4D9AD78a53a69bD089eE8f282CE0Cd0506Da7",
+      "power": 1428,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": true,
+      "isEOA": true
+    },
+    {
+      "index": 5,
+      "address": "0x5553EA7Bda594aDE7AFe91D279779a42b2B84208",
+      "power": 1429,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": false,
+      "isEOA": true
+    },
+    {
+      "index": 6,
+      "address": "0xBB472BC3962Ad02Ac660429FdBB319B5BC66DA7b",
+      "power": 1429,
+      "roles": [
+        "hot",
+        "locker",
+        "finalizer"
+      ],
+      "signedJuly22Hack": true,
+      "isEOA": true
+    }
+  ],
+  "coldValidators": [
+    {
+      "index": 0,
+      "address": "0x3b947f6c1e0184E829B2865A593952463714FC5E",
+      "power": 1428,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    },
+    {
+      "index": 1,
+      "address": "0x5627db96DFC7e65A4Af043FfB700490b2B20b2D3",
+      "power": 1429,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    },
+    {
+      "index": 2,
+      "address": "0x705a47DD4Ec15357F16370E7EdeB1eCF41348054",
+      "power": 1429,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    },
+    {
+      "index": 3,
+      "address": "0x8624691B02334e020b96b63CfA98a9C1e1a704b6",
+      "power": 1428,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    },
+    {
+      "index": 4,
+      "address": "0xa0b9601Ab1140Ff0569BaF2404663bbd56CcBeC0",
+      "power": 1428,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    },
+    {
+      "index": 5,
+      "address": "0xb48201115C358b085cF2e372e7274D6BED25C673",
+      "power": 1429,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    },
+    {
+      "index": 6,
+      "address": "0xb8F1D77221E82c899dE7bD78c2651eC05cc058a6",
+      "power": 1429,
+      "roles": [
+        "cold"
+      ],
+      "everObservedActing": false,
+      "isEOA": true
+    }
+  ],
+  "cumulativePowerOfHackSigners": 7142,
+  "totalValidatorPower": 10000,
+  "quorumRule": "3 * cumulativePower > 2 * totalValidatorPower  (i.e. strictly more than 2/3)"
+}
